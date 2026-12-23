@@ -1,4 +1,5 @@
 # ComfyUI-luori-Krea2
+# 已合并至：https://github.com/luori668/ComfyUI-Luori-Sunset.git
 
 ## 许可证与版权
 
